@@ -134,10 +134,15 @@ def home():
         page("/", "", f'<div class="slider">{slides}</div>' + "".join(sira))
         return
     k, bio = ANA["kapak"], ANA["biyodinamik"]
-    kapak = f'''<div class="kapak-alani">{img(k["gorsel"], k["baslik"], lazy=False)}<div><h1>{e(k["baslik"])}</h1><p>{e(k["altbaslik"])}</p><a class="btn" href="{u(k["baglanti"])}">{e(k["dugme"])}</a></div></div>'''
+    k2 = ANA.get("kapak2") or {"gorsel": "/gorseller/38e48a26.webp", "baslik": "Yağlarımız", "altbaslik": "Erken hasat, soğuk sıkım", "dugme": "Yağlarımızı keşfedin", "baglanti": "/zeytinyagi/"}
+    kareler = "".join(
+        f'<div class="kare{" acik" if i == 0 else ""}">{img(x["gorsel"], x["baslik"], lazy=False)}<div><h1>{e(x["baslik"])}</h1><p>{e(x.get("altbaslik"))}</p><a class="btn" href="{u(x["baglanti"])}">{e(x["dugme"])}</a></div></div>'
+        for i, x in enumerate([k, k2]))
+    kapak = f'<div class="kapak-alani">{kareler}<span class="noktalar"><button type="button" aria-label="1. görsel" class="acik"></button><button type="button" aria-label="2. görsel"></button></span></div>'
     biyo = f'<section class="orta biyo"><h2>{e(bio["baslik"])}</h2>{md(bio["metin"])}</section>'
     yazilar = f'<section><h2>ZEYTİNLİKTEN YAZILAR</h2><div class="simgeler">{icons}</div></section>'
-    yaglar = f'<section class="az"><h2>Yağlarımız</h2>{cards(URUNLER[:3])}<p class="tumu"><a class="btn" href="{u("/zeytinyagi/")}">Tüm yağlarımız</a></p></section>'
+    y = ANA.get("yaglar") or {"gorsel": "/gorseller/09f9be59.webp", "dugme": "Tüm yağlarımız"}
+    yaglar = f'<section class="az"><h2>Yağlarımız</h2><a class="tek" href="{u("/zeytinyagi/")}">{img(y["gorsel"], "Yağlarımız")}<span class="btn">{e(y["dugme"])}</span></a></section>'
     od = ANA["oduller"]
     oduller = f'<section class="oduller"><h2>{e(od["baslik"])}</h2><div>' + "".join(
         f'<figure>{img(o.get("gorsel"), o["ulke"]) or "<span class=bos>★</span>"}<figcaption><b>{e(o["ulke"])}</b>' +

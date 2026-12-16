@@ -81,7 +81,7 @@ content:
   - name: kapak
     label: Kapak (ilk görünen)
     type: object
-    fields:
+    fields: &id002
     - name: gorsel
       label: Fotoğraf
       type: image
@@ -96,6 +96,20 @@ content:
       type: string
     - name: baglanti
       label: Bağlantı
+      type: string
+  - name: kapak2
+    label: Kapak 2 (ürün görseli)
+    type: object
+    fields: *id002
+  - name: yaglar
+    label: Yağlarımız görseli
+    type: object
+    fields:
+    - name: gorsel
+      label: Fotoğraf
+      type: image
+    - name: dugme
+      label: Düğme yazısı
       type: string
   - name: oduller
     label: Ödüller
@@ -157,7 +171,7 @@ content:
     - name: dugme
       label: Düğme yazısı
       type: string
-    - &id002
+    - &id003
       name: baglanti
       label: Bağlantı (örn. /zeytinyagi)
       type: string
@@ -178,7 +192,7 @@ content:
     - name: dugme
       label: Düğme yazısı
       type: string
-    - *id002
+    - *id003
     list: true
   - name: yazi_simgeleri
     label: Yuvarlak blog simgeleri
@@ -190,7 +204,7 @@ content:
     - name: baslik
       label: Başlık
       type: string
-    - *id002
+    - *id003
     list: true
   - name: tanitim
     label: Tanıtım bölümü
@@ -202,7 +216,7 @@ content:
     - name: metin
       label: Metin
       type: text
-    - *id002
+    - *id003
     - name: dugme
       label: Düğme yazısı
       type: string
@@ -219,7 +233,7 @@ content:
     - name: metin
       label: Metin
       type: text
-    - *id002
+    - *id003
     - name: dugme
       label: Düğme yazısı
       type: string

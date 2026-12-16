@@ -19,8 +19,8 @@ body.butik{background:#fbfaf7;color:#3b3b36;font-size:15px}
 .butik footer{background:#1f2a1c;padding-top:60px}.butik footer h3{font-size:26px;color:#fff}
 @media(max-width:700px){body.butik .kart{position:static;transform:none;width:auto}.butik .slayt img{height:auto;aspect-ratio:4/5;min-height:0}.butik .serit{gap:16px;letter-spacing:3px}.butik section{margin:64px auto}}
 .kapak-alani{position:relative;height:88vh;min-height:480px;color:#fff;text-align:center}
-.kapak-alani>img{width:100%;height:100%;object-fit:cover}
-.kapak-alani>div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#0004;padding:20px}
+.kare{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 1s,visibility 1s}.kare.acik{opacity:1;visibility:visible}.kare>img{width:100%;height:100%;object-fit:cover}
+.kare>div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#0004;padding:20px}
 .butik .kapak-alani h1{color:#fff;font-size:clamp(44px,7vw,88px);margin:0}.kapak-alani p{font:500 22px Cormorant,serif;letter-spacing:1px}
 .butik .kapak-alani .btn{color:#fff;border-color:#fff}
 .hikaye .orta{max-width:760px}.hikaye .orta p{font:500 26px/1.6 Cormorant,serif}
@@ -40,3 +40,17 @@ body.butik{background:#fbfaf7;color:#3b3b36;font-size:15px}
 @media(max-width:700px){.oduller>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .butik section.basin{max-width:760px;text-align:center}.basin a{display:flex;flex-direction:column;gap:6px;text-decoration:none;border-block:1px solid #e0ddd2;padding:28px}
 .basin small{letter-spacing:3px;text-transform:uppercase}.basin strong{font:500 28px Cormorant,serif}.basin span{font-size:13px}
+.hikaye .az .tek{display:flex;flex-direction:column;align-items:center;gap:24px;text-decoration:none}.hikaye .az .tek img{width:100%;aspect-ratio:3/2;object-fit:cover}
+@media(max-width:700px){
+.hikaye .duyuru{display:none}
+.hikaye header{padding:14px 12px 12px;gap:12px}.hikaye .logo img{width:104px}
+.hikaye nav{display:flex;flex-wrap:nowrap;justify-content:space-between;gap:8px;width:100%;max-width:360px}
+.hikaye nav a{font-size:10px;letter-spacing:1px;white-space:nowrap}
+.hikaye .kapak-alani{height:68vh;min-height:420px}.butik.hikaye .kapak-alani h1{font-size:36px;line-height:1.2}.hikaye .kapak-alani p{font-size:18px;max-width:300px;margin:12px 0 20px}
+.hikaye section>h2,.hikaye .orta h2,.hikaye .sor h2{font-size:30px}.hikaye .orta p{font-size:21px}
+.hikaye section.az{margin-block:44px}.hikaye .az .tek img{aspect-ratio:4/3}
+}
+.noktalar{position:absolute;bottom:16px;left:0;right:0;display:flex;justify-content:center;gap:10px}
+.noktalar button{width:12px;height:12px;padding:0;border-radius:50%;border:1px solid #fff;background:transparent;cursor:pointer}.noktalar button.acik{background:#fff}
+.kare:nth-child(2)>div{justify-content:flex-end;padding-bottom:56px;background:linear-gradient(transparent 45%,#000b)}
+@media(max-width:700px){.kare:nth-child(2) h1,.kare:nth-child(2) p{display:none}}

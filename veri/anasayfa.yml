@@ -99,7 +99,7 @@ oduller:
     derece: ''
     yil: '2025'
   - gorsel: /gorseller/odul-londra.webp
-    ulke: Londra
+    ulke: İngiltere
     ad: London International Olive Oil Competition
     derece: Global Olive Oil Stars
     yil: '2026'
@@ -119,3 +119,6 @@ basin:
   - kaynak: Bodrum Kent TV
     baslik: Uluslararası Kalite Ödülü Aldılar
     baglanti: https://kenttv.net/haber/25165273/uluslararasi-kalite-odulu-aldilar
+yaglar:
+  gorsel: /gorseller/09f9be59.webp
+  dugme: Tüm yağlarımız

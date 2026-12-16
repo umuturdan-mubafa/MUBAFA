@@ -25,3 +25,9 @@ if (kareler.length > 1) {
   noktalar.forEach((d, i) => d.addEventListener('click', () => { goster(i); basla(); }));
   basla();
 }
+
+const dugme = document.querySelector('.menu-dugme');
+if (dugme) dugme.addEventListener('click', () => {
+  const acik = dugme.closest('header').classList.toggle('menu-acik');
+  dugme.setAttribute('aria-expanded', acik);
+});

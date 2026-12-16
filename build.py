@@ -65,7 +65,7 @@ def page(path, title, body, desc=None):
 <link rel="icon" href="{u(AY["logo"])}">
 <link rel="stylesheet" href="{u("/tema/font.css")}"><link rel="stylesheet" href="{u("/tema/stil.css")}">{extra}</head><body class="{"butik hikaye" if TEMA == "hikaye" else TEMA}">
 <div class="duyuru">{e(AY.get("duyuru"))}</div>
-<header><a href="{u("/")}" class="logo">{img(AY["logo"], AY["site_adi"], lazy=False)}</a><nav>{nav}</nav></header>
+<header><a href="{u("/")}" class="logo">{img(AY["logo"], AY["site_adi"], lazy=False)}</a><button class="menu-dugme" type="button" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button><nav>{nav}</nav></header>
 <main>{body}</main>
 <section class="sor"><h2>Bize Her Şeyi Sorun (Zeytinlikten Bildiriyoruz!) 🌿</h2>
 <p>Zeytinyağımız kadar berrak bir iletişim için buradayız! İster yeni hasat ne zaman diye sorun, ister "Salatama ne kadar döksem lezzet patlaması yaşarım?" diye danışın.</p>
@@ -84,8 +84,16 @@ def page(path, title, body, desc=None):
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(doc, encoding="utf-8")
 
+def govde(p):
+    # yazinin basinda basligi tekrar eden satirlari atla
+    sade = lambda x: re.sub(r"[#*_\s]", "", str(x)).replace("İ", "i").replace("I", "ı").lower()
+    satirlar = str(p["body"]).split("\n")
+    while satirlar and (not satirlar[0].strip() or sade(satirlar[0]) == sade(p["title"])):
+        satirlar.pop(0)
+    return md("\n".join(satirlar))
+
 def buttons(p):
-    b = f'<a class="btn wa" href="{wa(p["title"])}">WhatsApp\'tan sipariş ver</a>'
+    b = f'<a class="btn wa" href="{wa(p["title"])}"><span class="uzun">WhatsApp\'tan </span>sipariş ver</a>'
     link = p.get("trendyol") or AY.get("trendyol_magaza")
     if link:
         b += f'<a class="btn ty" href="{e(link)}">Trendyol\'da incele</a>'
@@ -174,7 +182,7 @@ OUT.mkdir()
 copy_images()
 shutil.copytree(ROOT / "tema", OUT / "tema")
 home()
-page("/zeytinyagi", "Dükkan", f'<section><h1>Dükkan</h1>{cards()}</section>')
+page("/zeytinyagi", "Yağlarımız", f'<section><h1>Yağlarımız</h1>{cards()}</section>')
 for p in URUNLER:
     pics = p.get("gorseller") or []
     thumbs = "".join(f'<button type="button">{img(g, p["title"])}</button>' for g in pics)
@@ -183,7 +191,7 @@ for p in URUNLER:
 <div><h1>{e(p["title"])}</h1>{year}{price(p)}{buttons(p)}<div class="metin">{md(p["body"])}</div></div></section>''')
 page("/blog", "Blog Yazılarımız", f"<section><h1>Blog Yazılarımız</h1>{posts()}</section>")
 for p in YAZILAR:
-    page("/blog/" + p["slug"], p["title"], f'<article class="yazi">{img(p.get("gorsel"), p["title"], "kapak", False)}<h1>{e(p["title"])}</h1>{md(p["body"])}</article>', p.get("ozet"))
+    page("/blog/" + p["slug"], p["title"], f'<article class="yazi">{img(p.get("gorsel"), p["title"], "kapak", False)}<h1>{e(p["title"])}</h1>{govde(p)}</article>', p.get("ozet"))
 for p in SAYFALAR:
-    page("/pages/" + p["slug"], p["title"], f'<article class="yazi">{img(p.get("gorsel"), p["title"], "kapak", False)}<h1>{e(p["title"])}</h1>{md(p["body"])}</article>')
+    page("/pages/" + p["slug"], p["title"], f'<article class="yazi">{img(p.get("gorsel"), p["title"], "kapak", False)}<h1>{e(p["title"])}</h1>{govde(p)}</article>')
 print(f"{len(URUNLER)} urun, {len(YAZILAR)} yazi, {len(SAYFALAR)} sayfa -> {OUT}")

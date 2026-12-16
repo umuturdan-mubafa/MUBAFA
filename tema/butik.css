@@ -69,3 +69,49 @@ body.butik{background:#fbfaf7;color:#3b3b36;font-size:15px}
 }
 @media(min-width:701px){.kapak-alani{height:calc(100vh - 100px);min-height:440px}}
 @media(min-width:701px){a.tek{display:block;max-width:680px;margin-left:auto;margin-right:auto;text-align:center}a.tek img{width:100%}}
+/* telefonda acilir menu */
+.menu-dugme{display:none}
+@media(max-width:700px){
+.hikaye header{flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:14px 20px;gap:0}
+.hikaye .logo img{width:104px}
+.hikaye .menu-dugme{display:flex;flex-direction:column;justify-content:center;gap:6px;width:44px;height:44px;padding:9px;background:none;border:0;cursor:pointer}
+.menu-dugme span{display:block;height:1.5px;background:#1f2a1c}
+.hikaye nav{display:none}
+.hikaye header.menu-acik nav{display:flex;flex-direction:column;align-items:center;gap:0;max-width:none;width:100%;padding-top:8px}
+.hikaye header.menu-acik nav a{font-size:13px;letter-spacing:3px;padding:13px 0;width:100%;text-align:center;border-top:1px solid #e6e2d6}
+}
+@media(max-width:700px){.hikaye header.menu-acik nav a[href$="/zeytinyagi/"]{order:-1}}
+/* ana sayfa: beyaz logo ve menu gorselin ustunde */
+body:has(.kapak-alani) header:not(.menu-acik){position:absolute;top:0;left:0;right:0;z-index:20;background:linear-gradient(#0009,#0000);border:0}
+body:has(.kapak-alani) header:not(.menu-acik) .logo img{filter:brightness(0) invert(1)}
+body:has(.kapak-alani) header:not(.menu-acik) nav a{color:#fff}
+body:has(.kapak-alani) header:not(.menu-acik) .menu-dugme span{background:#fff}
+body:has(.kapak-alani) header.menu-acik{position:absolute;top:0;left:0;right:0;z-index:20;background:#fbfaf7}
+@media(min-width:701px){.kapak-alani{height:100vh}}
+.kare:nth-child(2) h1,.kare:nth-child(2) p{display:none}
+/* telefon duzeni */
+@media(max-width:700px){
+.hikaye .urunler{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}
+.hikaye .urunler article{display:flex;flex-direction:column;margin:0;padding:0}
+.hikaye .urunler img{width:100%;aspect-ratio:3/4;height:auto;object-fit:cover}
+.hikaye .urunler h3{font-size:15px;line-height:1.3;margin:8px 0}
+.hikaye .urunler .butonlar{margin-top:auto;display:flex;flex-direction:column;gap:6px}
+.hikaye .urunler .btn{font-size:9.5px;letter-spacing:1px;padding:10px 4px;text-align:center}
+.hikaye .hikayeler article{margin:0;padding:24px 20px;text-align:center}
+.hikaye .hikayeler img{width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}
+.hikaye .hikayeler h2{font-size:24px;margin:14px 0 6px}
+.hikaye .hikayeler p{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;margin:0 0 14px}
+.hikaye .simgeler{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 8px}
+.hikaye .simgeler a{width:auto;margin:0}.hikaye .simgeler img{width:64px;height:64px}.hikaye .simgeler span{font-size:11px;line-height:1.35}
+.hikaye .galeri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.hikaye .galeri img{width:100%;aspect-ratio:1;height:auto;object-fit:cover}
+.hikaye .galeri img:nth-child(n+4):last-child:nth-child(3n+2){grid-column:span 2;aspect-ratio:2/1}
+.hikaye .urun .metin blockquote,.hikaye .urun .metin ul{margin-left:0}.hikaye .urun .metin ul{padding-left:18px}
+.hikaye .yazilar a{margin-bottom:0}
+}
+@media(max-width:700px){
+.hikaye .urunler .uzun{display:none}
+.hikaye .simgeler a{display:flex;flex-direction:column;align-items:center;text-align:center}
+.hikaye .simgeler img{width:100px;height:100px;max-width:100%;margin:-6px auto -10px}
+}
+@media(max-width:700px){.hikaye .galeri:has(img:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}}

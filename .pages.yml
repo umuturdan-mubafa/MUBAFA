@@ -30,6 +30,9 @@ content:
     label: Fotoğraflar (ilki ana fotoğraf)
     type: image
     list: true
+  - name: tukendi
+    label: Tükendi (sipariş düğmesi gizlenir)
+    type: boolean
   - name: trendyol
     label: Trendyol linki
     type: string

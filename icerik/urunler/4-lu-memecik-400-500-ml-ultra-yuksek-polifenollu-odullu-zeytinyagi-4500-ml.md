@@ -1,4 +1,5 @@
 ---
+tukendi: true
 title: 4 lü Memecik (400+) / 500 ml Ultra Yüksek Polifenollü Ödüllü Zeytinyağı 4*500 ml
 yayinda: true
 sira: 3

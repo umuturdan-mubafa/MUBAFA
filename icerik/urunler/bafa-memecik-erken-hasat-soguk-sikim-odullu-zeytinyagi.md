@@ -1,4 +1,5 @@
 ---
+tukendi: true
 title: 2 Adet Memecik (400+) /2* 500 ml Ultra Yüksek Polifenollü Ödüllü Zeytinyağı
 yayinda: true
 sira: 10

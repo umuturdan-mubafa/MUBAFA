@@ -31,3 +31,8 @@ if (dugme) dugme.addEventListener('click', () => {
   const acik = dugme.closest('header').classList.toggle('menu-acik');
   dugme.setAttribute('aria-expanded', acik);
 });
+
+// WhatsApp mesajina gelinen sayfanin adresini ekle
+document.querySelectorAll('a.wa[data-sayfa]').forEach(a => {
+  a.href += encodeURIComponent('\n' + new URL(a.dataset.sayfa, location.href).href);
+});

@@ -1,4 +1,5 @@
 ---
+tukendi: true
 title: Memecik (600+) / 500 ml Ultra Yüksek Polifenollü Erken Hasat Soğuk Sıkım Zeytinyağı Sınırlı Sayıda
 yayinda: true
 sira: 8

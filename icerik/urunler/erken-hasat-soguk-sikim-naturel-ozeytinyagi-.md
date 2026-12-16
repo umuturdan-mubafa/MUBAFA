@@ -1,4 +1,5 @@
 ---
+tukendi: true
 title: Memecik (400+) / 3 lt Ultra Yüksek Polifenollü Erken Hasat Soğuk Sıkım Ödüllü Zeytinyağı
 yayinda: true
 sira: 9

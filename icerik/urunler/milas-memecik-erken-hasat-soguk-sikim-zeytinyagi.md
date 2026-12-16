@@ -1,4 +1,5 @@
 ---
+tukendi: true
 title: Milas Memecik Erken Hasat Soğuk Sıkım Zeytinyağı
 yayinda: false
 sira: 51

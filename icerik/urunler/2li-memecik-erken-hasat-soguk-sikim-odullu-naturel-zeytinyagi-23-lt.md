@@ -1,4 +1,5 @@
 ---
+tukendi: true
 title: 2'li Memecik Erken Hasat Soğuk Sıkım Ödüllü Naturel Zeytinyağı 2*3 lt
 yayinda: true
 sira: 5

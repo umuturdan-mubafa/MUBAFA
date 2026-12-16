@@ -38,6 +38,11 @@ URUNLER = sorted((p for p in load("urunler") if p.get("yayinda", True)),
 YAZILAR = sorted(load("yazilar"), key=lambda p: str(p.get("date", "")), reverse=True)
 SAYFALAR = load("sayfalar")
 
+def soru(urun=None):
+    konu = f"{urun} hakkında bir sorum var." if urun else "Bir sorum var."
+    number = re.sub(r"\D", "", str(AY.get("whatsapp", "")))
+    return e(f"https://wa.me/{number}?text={urllib.parse.quote('Merhaba, web sitenizden yazıyorum. ' + konu)}")
+
 def wa(urun=None):
     text = AY.get("whatsapp_mesaji", "").replace("{urun}", urun) if urun else "Merhaba, bir sorum var."
     number = re.sub(r"\D", "", str(AY.get("whatsapp", "")))
@@ -48,7 +53,7 @@ def img(src, alt="", cls="", lazy=True):
         return ""
     return f'<img src="{u(src)}" alt="{e(alt)}" class="{cls}"' + (' loading="lazy">' if lazy else ">")
 
-def page(path, title, body, desc=None):
+def page(path, title, body, desc=None, urun=None):
     menu = [("Dükkan", "/zeytinyagi/"), ("Çiftliğimiz", "/blog/ciftligimiz/"),
             ("Polifenol Hakkında", "/blog/yuksek-polifenollu-zeytinyagi/"), ("Blog Yazılarımız", "/blog/")]
     if TEMA == "hikaye":
@@ -69,7 +74,7 @@ def page(path, title, body, desc=None):
 <main>{body}</main>
 <section class="sor"><h2>Bize Her Şeyi Sorun (Zeytinlikten Bildiriyoruz!) 🌿</h2>
 <p>Zeytinyağımız kadar berrak bir iletişim için buradayız! İster yeni hasat ne zaman diye sorun, ister "Salatama ne kadar döksem lezzet patlaması yaşarım?" diye danışın.</p>
-<a class="btn wa" href="{wa()}">WhatsApp'tan yazın</a></section>
+<a class="btn wa" data-sayfa="{u(path.rstrip("/") + "/")}" href="{soru(urun)}">WhatsApp'tan yazın</a></section>
 <footer><div><h3>Mubafa</h3>
 <p><b>Meraklısına:</b> <a href="tel:{e(re.sub(r"[^0-9+]", "", str(AY["telefon"])))}">{e(AY["telefon"])}</a></p>
 <p><b>Yazmayı Sevenlere:</b> <a href="mailto:{e(AY["eposta"])}">{e(AY["eposta"])}</a></p>
@@ -93,7 +98,10 @@ def govde(p):
     return md("\n".join(satirlar))
 
 def buttons(p):
-    b = f'<a class="btn wa" href="{wa(p["title"])}"><span class="uzun">WhatsApp\'tan </span>sipariş ver</a>'
+    if p.get("tukendi"):
+        return '<div class="butonlar"><span class="tukendi">Tükendi</span></div>'
+    sayfa = u("/" + p["slug"] + "/")
+    b = f'<a class="btn wa" data-sayfa="{sayfa}" href="{wa(p["title"])}"><span class="uzun">WhatsApp\'tan </span>sipariş ver</a>'
     link = p.get("trendyol") or AY.get("trendyol_magaza")
     if link:
         b += f'<a class="btn ty" href="{e(link)}">Trendyol\'da incele</a>'
@@ -188,7 +196,7 @@ for p in URUNLER:
     thumbs = "".join(f'<button type="button">{img(g, p["title"])}</button>' for g in pics)
     year = f'<p><b>Hasat yılı:</b> {e(p["hasat_yili"])}</p>' if p.get("hasat_yili") else ""
     page("/" + p["slug"], p["title"], f'''<section class="urun"><div class="foto">{img(pics[0] if pics else "", p["title"], "buyuk", False)}<div class="kucukler">{thumbs}</div></div>
-<div><h1>{e(p["title"])}</h1>{year}{price(p)}{buttons(p)}<div class="metin">{md(p["body"])}</div></div></section>''')
+<div><h1>{e(p["title"])}</h1>{year}{price(p)}{buttons(p)}<div class="metin">{md(p["body"])}</div></div></section>''', urun=p["title"])
 page("/blog", "Blog Yazılarımız", f"<section><h1>Blog Yazılarımız</h1>{posts()}</section>")
 for p in YAZILAR:
     page("/blog/" + p["slug"], p["title"], f'<article class="yazi">{img(p.get("gorsel"), p["title"], "kapak", False)}<h1>{e(p["title"])}</h1>{govde(p)}</article>', p.get("ozet"))

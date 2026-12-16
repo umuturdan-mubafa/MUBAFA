@@ -1,0 +1,25 @@
+body.dogal{background:#f1e9d8;color:#4a3f2f;font-family:Lora,Georgia,serif}
+.dogal h1,.dogal h2,.dogal h3{color:#3f4a1f;font-family:Lora,serif}
+.dogal section>h2,.dogal .orta h2{font-size:34px}
+.dogal .duyuru{background:#a8532c;font-style:italic}
+.dogal header{background:#3f4a1f}.dogal .logo{background:#f1e9d8;border-radius:50%;width:96px;height:96px;display:grid;place-items:center}.dogal .logo img{width:78px}
+.dogal nav a{color:#f1e9d8}
+.dogal .slider{margin:28px auto;max-width:1240px;padding:0 20px;gap:20px}
+.dogal .slayt{display:grid;grid-template-columns:2fr 3fr;background:#e6d9bd;border-radius:28px;overflow:hidden}
+.dogal .slayt picture{grid-column:2;grid-row:1}.dogal .slayt img{height:100%;aspect-ratio:4/3;object-fit:cover}
+.dogal .kart{position:static;transform:none;grid-column:1;grid-row:1;align-self:center;background:none;padding:32px;max-width:none}.dogal .kart h2{font-size:36px}
+.dogal .slayt:not(:has(.kart)) picture{grid-column:1/-1}
+.dogal .btn{background:#a8532c;border-color:#a8532c;border-radius:40px}
+.dogal .btn.wa{background:#4d5d22;border-color:#4d5d22}.dogal .btn.ty{background:transparent;color:#a8532c}
+.dogal .serit{background:transparent;color:#a8532c;border-block:2px dashed #c9b48a;max-width:1200px;margin:32px auto}
+.dogal .hikayeler{display:flex;flex-direction:column;gap:56px;text-align:left}
+.dogal .hikayeler article{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;align-content:center;align-items:center}
+.dogal .hikayeler article>img{grid-row:1/span 3;border-radius:28px;aspect-ratio:4/3}
+.dogal .hikayeler article>*:not(img){grid-column:2;justify-self:start}
+.dogal .hikayeler article:nth-child(even)>img{grid-column:2}.dogal .hikayeler article:nth-child(even)>*:not(img){grid-column:1}
+.dogal .urunler article{background:#fbf6ea;border-radius:24px;padding:14px;box-shadow:0 6px 20px #6b552014}.dogal .urunler article a>img{border-radius:16px}
+.dogal .kutular{max-width:1200px;margin:48px auto;gap:20px;padding:0 20px}.dogal .kutu{border-radius:28px;overflow:hidden}.dogal .kutu img{aspect-ratio:1}
+.dogal .simgeler img{background:#fbf6ea;border-color:#c9b48a}
+.dogal .galeri img{border-radius:16px}
+.dogal footer{background:#3f4a1f;border-radius:36px 36px 0 0}
+@media(max-width:700px){.dogal .slayt{display:flex;flex-direction:column}.dogal .hikayeler article{display:block}.dogal .slayt img{aspect-ratio:4/5;height:auto}}

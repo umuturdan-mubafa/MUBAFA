@@ -1,0 +1,42 @@
+body.butik{background:#fbfaf7;color:#3b3b36;font-size:15px}
+.butik h1,.butik h2,.butik h3{font-family:Cormorant,Georgia,serif;font-weight:500;color:#1f2a1c}
+.butik section>h2,.butik .orta h2,.butik .sor h2{font-size:42px;letter-spacing:1px}
+.butik .duyuru{background:transparent;color:#7a7a6c;border-bottom:1px solid #e6e3da;font-family:Cormorant,serif;font-size:17px}
+.butik header{flex-direction:column;padding:28px 4vw 18px;border-bottom:1px solid #e6e3da}.butik .logo img{width:150px}
+.butik nav a{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#1f2a1c}
+.butik .slayt img{aspect-ratio:auto;height:82vh;min-height:460px}
+.butik .kart{left:50%;right:auto;top:auto;bottom:40px;transform:translateX(-50%);background:#fbfaf7;border-radius:0;width:min(520px,90%);max-width:none;padding:22px 30px}
+.butik .kart h2{font-size:38px}
+.butik .btn{background:transparent;color:#1f2a1c;border:1px solid #1f2a1c;border-radius:0;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;padding:13px 24px}
+.butik .serit{background:transparent;color:#7a7a6c;border-bottom:1px solid #e6e3da;font:500 18px Cormorant,serif;letter-spacing:6px;justify-content:center;gap:56px;padding:22px}
+.butik section{margin:110px auto}
+.butik .urunler{grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:72px 36px;text-align:center}
+.butik .urunler article a>img{aspect-ratio:4/5;border-radius:0}.butik .urunler h3{font-size:22px;line-height:1.35}
+.butik .urunler .butonlar{align-items:center}
+.butik .kutu div{background:#0003}.butik .kutu strong{font-family:Cormorant,serif;font-weight:500}
+.butik .simgeler img{border:0;background:#f3f1ea}
+.butik .hikayeler{gap:60px}.butik .hikayeler img{aspect-ratio:4/5}.butik .hikayeler h2{font-size:34px}
+.butik footer{background:#1f2a1c;padding-top:60px}.butik footer h3{font-size:26px;color:#fff}
+@media(max-width:700px){body.butik .kart{position:static;transform:none;width:auto}.butik .slayt img{height:auto;aspect-ratio:4/5;min-height:0}.butik .serit{gap:16px;letter-spacing:3px}.butik section{margin:64px auto}}
+.kapak-alani{position:relative;height:88vh;min-height:480px;color:#fff;text-align:center}
+.kapak-alani>img{width:100%;height:100%;object-fit:cover}
+.kapak-alani>div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#0004;padding:20px}
+.butik .kapak-alani h1{color:#fff;font-size:clamp(44px,7vw,88px);margin:0}.kapak-alani p{font:500 22px Cormorant,serif;letter-spacing:1px}
+.butik .kapak-alani .btn{color:#fff;border-color:#fff}
+.hikaye .orta{max-width:760px}.hikaye .orta p{font:500 26px/1.6 Cormorant,serif}
+.hikaye .hikayeler{display:flex;flex-direction:column;gap:120px;text-align:left;margin:110px auto}
+.hikaye .hikayeler article{display:grid;grid-template-columns:1fr 1fr;column-gap:64px;align-content:center;align-items:center}
+.hikaye .hikayeler article>img{grid-row:1/span 3;aspect-ratio:4/5}
+.hikaye .hikayeler article>*:not(img){grid-column:2;justify-self:start}
+.hikaye .hikayeler article:nth-child(even)>img{grid-column:2}.hikaye .hikayeler article:nth-child(even)>*:not(img){grid-column:1}
+.hikaye .biyo{max-width:none;background:#e9e9dc;padding:72px max(20px,calc(50% - 380px));margin-bottom:0}
+.hikaye .az{max-width:900px}.hikaye section.az{margin-block:72px}.hikaye .az .urunler{grid-template-columns:repeat(3,1fr);gap:24px}.hikaye .az .butonlar,.hikaye .az .fiyat{display:none}.hikaye .az h3{font-size:17px}.tumu{text-align:center;margin-top:32px}
+@media(max-width:700px){.hikaye .hikayeler{gap:64px}.hikaye .hikayeler article{display:block}.hikaye .az .urunler{grid-template-columns:1fr}.kapak-alani{height:75vh}}
+.butik section.oduller{max-width:none;margin:0;padding:64px 20px;background:#1f2a1c;text-align:center;color:#f3f1e6}
+.butik .oduller h2{color:#fff;margin-top:0}.oduller>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;max-width:1000px;margin:auto}
+.oduller figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px}.oduller img,.oduller .bos{height:130px;width:auto}
+.oduller .bos{width:130px;border:2px solid #c9c9bd;border-radius:50%;display:grid;place-items:center;font-size:54px;color:#c9c9bd}
+.oduller figcaption{display:flex;flex-direction:column;font-size:13px}.oduller figcaption b{font:700 26px Cormorant,serif;letter-spacing:2px}
+@media(max-width:700px){.oduller>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.butik section.basin{max-width:760px;text-align:center}.basin a{display:flex;flex-direction:column;gap:6px;text-decoration:none;border-block:1px solid #e0ddd2;padding:28px}
+.basin small{letter-spacing:3px;text-transform:uppercase}.basin strong{font:500 28px Cormorant,serif}.basin span{font-size:13px}

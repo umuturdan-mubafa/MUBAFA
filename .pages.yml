@@ -1,0 +1,301 @@
+media:
+  input: gorseller
+  output: /gorseller
+content:
+- name: urunler
+  label: Ürünler
+  type: collection
+  path: icerik/urunler
+  view:
+    fields:
+    - title
+    - yayinda
+    - sira
+  fields:
+  - &id001
+    name: title
+    label: Başlık
+    type: string
+    required: true
+  - name: yayinda
+    label: Sitede görünsün
+    type: boolean
+  - name: sira
+    label: Sıra (küçük olan önce)
+    type: number
+  - name: hasat_yili
+    label: Hasat yılı
+    type: string
+  - name: gorseller
+    label: Fotoğraflar (ilki ana fotoğraf)
+    type: image
+    list: true
+  - name: trendyol
+    label: Trendyol linki
+    type: string
+  - name: fiyat
+    label: Fiyat (yalnız sayı)
+    type: string
+  - name: body
+    label: Açıklama
+    type: rich-text
+- name: yazilar
+  label: Blog yazıları
+  type: collection
+  path: icerik/yazilar
+  view:
+    fields:
+    - title
+    - date
+  fields:
+  - *id001
+  - name: date
+    label: Tarih
+    type: date
+  - name: gorsel
+    label: Kapak fotoğrafı
+    type: image
+  - name: ozet
+    label: Kısa özet
+    type: text
+  - name: body
+    label: Yazı
+    type: rich-text
+- name: sayfalar
+  label: Sayfalar
+  type: collection
+  path: icerik/sayfalar
+  fields:
+  - *id001
+  - name: gorsel
+    label: Kapak fotoğrafı
+    type: image
+  - name: body
+    label: Metin
+    type: rich-text
+- name: anasayfa
+  label: Ana sayfa
+  type: file
+  path: veri/anasayfa.yml
+  fields:
+  - name: kapak
+    label: Kapak (ilk görünen)
+    type: object
+    fields:
+    - name: gorsel
+      label: Fotoğraf
+      type: image
+    - name: baslik
+      label: Başlık
+      type: string
+    - name: altbaslik
+      label: Alt başlık
+      type: string
+    - name: dugme
+      label: Düğme yazısı
+      type: string
+    - name: baglanti
+      label: Bağlantı
+      type: string
+  - name: oduller
+    label: Ödüller
+    type: object
+    fields:
+    - name: baslik
+      label: Başlık
+      type: string
+    - name: liste
+      label: Ödül listesi
+      type: object
+      list: true
+      fields:
+      - name: gorsel
+        label: Madalya görseli
+        type: image
+      - name: ulke
+        label: Ülke / şehir
+        type: string
+      - name: ad
+        label: Yarışma adı
+        type: string
+      - name: derece
+        label: Derece
+        type: string
+      - name: yil
+        label: Yıl
+        type: string
+  - name: biyodinamik
+    label: Biyodinamik tarım
+    type: object
+    fields:
+    - name: baslik
+      label: Başlık
+      type: string
+    - name: metin
+      label: Metin
+      type: text
+  - name: sloganlar
+    label: Kayan sloganlar
+    type: string
+    list: true
+  - name: slaytlar
+    label: Büyük kayan görseller
+    type: object
+    fields:
+    - name: gorsel
+      label: Fotoğraf (bilgisayar)
+      type: image
+    - name: gorsel_mobil
+      label: Fotoğraf (telefon)
+      type: image
+    - name: baslik
+      label: Başlık
+      type: string
+    - name: altbaslik
+      label: Alt başlık
+      type: string
+    - name: dugme
+      label: Düğme yazısı
+      type: string
+    - &id002
+      name: baglanti
+      label: Bağlantı (örn. /zeytinyagi)
+      type: string
+    list: true
+  - name: kutular
+    label: İki büyük kutu
+    type: object
+    fields:
+    - name: gorsel
+      label: Fotoğraf
+      type: image
+    - name: baslik
+      label: Başlık
+      type: string
+    - name: altbaslik
+      label: Alt başlık
+      type: string
+    - name: dugme
+      label: Düğme yazısı
+      type: string
+    - *id002
+    list: true
+  - name: yazi_simgeleri
+    label: Yuvarlak blog simgeleri
+    type: object
+    fields:
+    - name: gorsel
+      label: Simge
+      type: image
+    - name: baslik
+      label: Başlık
+      type: string
+    - *id002
+    list: true
+  - name: tanitim
+    label: Tanıtım bölümü
+    type: object
+    fields:
+    - name: baslik
+      label: Başlık
+      type: string
+    - name: metin
+      label: Metin
+      type: text
+    - *id002
+    - name: dugme
+      label: Düğme yazısı
+      type: string
+  - name: hikayeler
+    label: Hikaye blokları
+    type: object
+    fields:
+    - name: gorsel
+      label: Fotoğraf
+      type: image
+    - name: baslik
+      label: Başlık
+      type: string
+    - name: metin
+      label: Metin
+      type: text
+    - *id002
+    - name: dugme
+      label: Düğme yazısı
+      type: string
+    list: true
+  - name: galeri
+    label: Fotoğraf galerisi
+    type: image
+    list: true
+  - name: basin
+    label: Basında Biz
+    type: object
+    fields:
+    - name: baslik
+      label: Başlık
+      type: string
+    - name: haberler
+      label: Haberler
+      type: object
+      list: true
+      fields:
+      - name: kaynak
+        label: Yayın adı
+        type: string
+      - name: baslik
+        label: Haber başlığı
+        type: string
+      - name: baglanti
+        label: Haber linki
+        type: string
+- name: ayarlar
+  label: Ayarlar
+  type: file
+  path: veri/ayarlar.yml
+  fields:
+  - name: site_adi
+    label: Site adı
+    type: string
+  - name: aciklama
+    label: Google açıklaması
+    type: text
+  - name: alan_adi
+    label: Alan adı
+    type: string
+  - name: duyuru
+    label: Üst şerit yazısı
+    type: string
+  - name: logo
+    label: Logo
+    type: image
+  - name: whatsapp
+    label: WhatsApp numarası (90 ile)
+    type: string
+  - name: whatsapp_mesaji
+    label: Hazır mesaj ({urun} = ürün adı)
+    type: string
+  - name: telefon
+    label: Telefon
+    type: string
+  - name: eposta
+    label: E-posta
+    type: string
+  - name: adres
+    label: Adres
+    type: text
+  - name: trendyol_magaza
+    label: Trendyol mağaza linki
+    type: string
+  - name: fiyat_goster
+    label: Fiyatlar görünsün
+    type: boolean
+  - name: instagram
+    label: Instagram
+    type: string
+  - name: youtube
+    label: YouTube
+    type: string
+  - name: tasarim
+    label: Tasarım (hikaye, butik, dogal)
+    type: string

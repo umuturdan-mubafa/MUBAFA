@@ -1,0 +1,121 @@
+kapak:
+  gorsel: /gorseller/254cff77.webp
+  baslik: Sevgi Akışkandır...
+  altbaslik: Bafa’dan, Milas’ın Akçalı köyü yolundaki çiftliğimizden
+  dugme: HİKAYEMİZ
+  baglanti: /blog/munun-cocuklari
+biyodinamik:
+  baslik: Biyodinamik Tarım
+  metin: Çiftliğimizde biyodinamik tarım yöntemlerini uyguluyoruz. Kimyasal ilaç, tarım ilacı ve gübre kullanmıyor; ağaçlarımızı az budama, sınırlı dip temizliği ve en çok da sevgimizle büyütüyoruz.
+sloganlar:
+- ERKEN HASAT
+- SOĞUK SIKIM
+- YÜKSEK POLİFENOL
+slaytlar:
+- gorsel: /gorseller/38e48a26.webp
+  gorsel_mobil: /gorseller/2ed34a50.webp
+  baslik: 400+ Yüksek Polifenollü
+  altbaslik: Soğuk Sıkım Naturel Zeytinyağı 400+ Yüksek Polifenollü
+  dugme: ÜRÜNE GİT
+  baglanti: /zeytinyagi
+- gorsel: /gorseller/e9e3a696.webp
+  gorsel_mobil: /gorseller/75eeec69.webp
+  baslik: ÇİĞ
+  altbaslik: İLK GÜN HASADI
+  dugme: SINIRLI SAYIDA
+  baglanti: /cig-ilk-gun-hasadi-erken-hasat-soguk-sikim-naturel-zeytinyagi
+- gorsel: /gorseller/f1571add.webp
+  gorsel_mobil: /gorseller/f1afc0ea.webp
+  baslik: null
+  altbaslik: null
+  dugme: null
+  baglanti: ''
+kutular:
+- gorsel: /gorseller/93a5e61a.webp
+  baslik: '668'
+  altbaslik: ULTRA YÜKSEK POLİFENOL DEĞERİ
+  dugme: POLİFENOL NEDİR
+  baglanti: /pages/about-us
+- gorsel: /gorseller/d1f9c2a0.webp
+  baslik: ERKEN HASAT
+  altbaslik: SOĞUK SIKIM
+  dugme: DÜKKAN
+  baglanti: /zeytinyagi
+yazi_simgeleri:
+- gorsel: /gorseller/848d691a.webp
+  baslik: Erken Hasat Soğuk Sıkım
+  baglanti: /blog/erken-hasat-soguk-sikim-zeytinyagi-nedir
+- gorsel: /gorseller/26018e63.webp
+  baslik: Polifenol Nedir?
+  baglanti: /blog/yuksek-polifenollu-zeytinyagi
+- gorsel: /gorseller/6a5372ae.webp
+  baslik: Çiftliğimiz
+  baglanti: /blog/ciftligimiz
+- gorsel: /gorseller/5b1c31f4.webp
+  baslik: Analiz Sonuçlarımız
+  baglanti: /blog/tarim-ve-orman-bakanligi-analiz-sonuclarimiz
+- gorsel: /gorseller/073159bf.webp
+  baslik: Selene ve Endymion
+  baglanti: /blog/bafa-golu-efsanesi--selene-ve-endymion
+- gorsel: /gorseller/a8f973fd.webp
+  baslik: Yediler Manastırı
+  baglanti: /blog/yediler-manastiri
+- gorsel: /gorseller/ae65295e.webp
+  baslik: Heraklia Antik Kenti
+  baglanti: /blog/heraklia-antik-kenti
+tanitim:
+  baslik: MUBAFA NEDİR?
+  metin: Her şey doğan güneşin ardından başlayan her yeni günde kendimize uyanmamız ile başlıyor.
+  baglanti: /blog/munun-cocuklari
+  dugme: Mu'nun Çocukları
+hikayeler:
+- gorsel: /gorseller/18c6b1b1.webp
+  baslik: ÇİFTLİK
+  metin: Kadim zeytin ağaçlarının gözünden, bizim kalbimizden görmekse yaşam dünyayı sevginin akışkan haliyle tabiatın parçası olduğumuzu hatırladığımız zeytinin yolculuğunda en doğal ve aromalı zeytinyağı üreticileri olarak hiçbir kimyasal ilacın, tarım ilaçlarının ve gübrenin kullanılmadığı çiftliğimizde doğa ananın bizim ellerimiz ile küçük dokunuşlar yaparak az budama ve sınırlı dip temizliği en çokta sevgimiz ile büyüttüğümüz zeytinlerimiz ile yolculuğumuza tanık olmaya Şen Köye sizleride bekleriz.
+  baglanti: /blog/ciftligimiz
+  dugme: Çiftliğimiz
+- gorsel: /gorseller/a7528bfb.webp
+  baslik: MU
+  metin: Her şey doğan güneşin ardından başlayan her yeni günde kendimize uyanmamız ile başlıyor. Her gün yeni bir oyuna açılan perde de 10 kasım sabahı bizler için değişen perdeyi becerikli yaşam yolculuğumuza açtığımız günlerden biri oldu.Biz Ergül, Kerim, Suna, Umut dört kafadar hayallerimizin gerçek olduğu o gün 10 Kasım Mustafa Kemal Atatük’ ün hücrelerimizden yansıdığını biliyordum.Biz sevginin yeryüzündeki iz düşünleriyiz. Bu hayatı neşe ve huzur içinde paylaşarak yaşamayı seçiyoruz. Zeytin ağacının kadim bilgisi ve tabiatın rehberliği ile dengeli yaşamı birbirimize hatırlatanlarız.Birlikte, dengeli ve neşeli olmasını temenni ederim
+  baglanti: /blog/munun-cocuklari
+  dugme: Mu'nun Çocukları
+- gorsel: /gorseller/2d05ff8a.webp
+  baslik: ERKEN HASAT
+  metin: Erken hasat, zeytinlerin henüz tam olgunlaşmamışken, yeşil renge ve acı bir tada sahipken hasat edildiği dönemi ifade ediyor. Genellikle eylül ve ekim aylarında gerçekleşen erken hasatta zeytinlerin sahip olduğu yüksek polifenol oranı, aromatik bileşenler, antioksidan özellikler ve zengin besin değerleri maksimum seviyede oluyor. Aynı zamanda henüz tam olgunlaşmayan zeytinlerde yüksek oranda “oleuropein” maddesi de bulunuyor.
+  baglanti: /bafa-memecik-erken-hasat-soguk-sikim-odullu-zeytinyagi
+  dugme: Erken Hasat Nedir?
+galeri:
+- /gorseller/7708c5eb.webp
+- /gorseller/eed15f6f.webp
+- /gorseller/aee7fce5.webp
+- /gorseller/09f9be59.webp
+- /gorseller/3e04c4a2.webp
+oduller:
+  baslik: Ödüllerimiz
+  liste:
+  - gorsel: /gorseller/odul-italya.webp
+    ulke: İtalya
+    ad: EVO International Olive Oil Contest
+    derece: ''
+    yil: '2025'
+  - gorsel: /gorseller/odul-londra.webp
+    ulke: Londra
+    ad: London International Olive Oil Competition
+    derece: Global Olive Oil Stars
+    yil: '2026'
+  - gorsel: /gorseller/odul-anadolu.webp
+    ulke: Türkiye
+    ad: Anatolian International Olive Oil Competition
+    derece: ''
+    yil: '2025'
+  - gorsel: /gorseller/odul-japonya.webp
+    ulke: Japonya
+    ad: Japan Olive Oil Prize
+    derece: ''
+    yil: '2025'
+basin:
+  baslik: Basında Biz
+  haberler:
+  - kaynak: Bodrum Kent TV
+    baslik: Uluslararası Kalite Ödülü Aldılar
+    baglanti: https://kenttv.net/haber/25165273/uluslararasi-kalite-odulu-aldilar

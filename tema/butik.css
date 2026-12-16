@@ -54,3 +54,18 @@ body.butik{background:#fbfaf7;color:#3b3b36;font-size:15px}
 .noktalar button{width:12px;height:12px;padding:0;border-radius:50%;border:1px solid #fff;background:transparent;cursor:pointer}.noktalar button.acik{background:#fff}
 .kare:nth-child(2)>div{justify-content:flex-end;padding-bottom:56px;background:linear-gradient(transparent 45%,#000b)}
 @media(max-width:700px){.kare:nth-child(2) h1,.kare:nth-child(2) p{display:none}}
+/* kisa ust bolum */
+.hikaye .duyuru{display:none}
+.hikaye header{flex-direction:row;justify-content:space-between;align-items:center;padding:12px 5vw;gap:16px}
+.hikaye .logo img{width:118px}
+/* kucuk oduller */
+.butik section.oduller{padding:30px 16px}.butik .oduller h2{font-size:26px;margin:0 0 18px}
+.oduller>div{max-width:760px;gap:16px}.oduller figure{gap:8px}.oduller img,.oduller .bos{height:64px}
+.oduller figcaption{font-size:11px;line-height:1.5}.oduller figcaption b{font-size:18px;letter-spacing:1px}
+@media(max-width:700px){
+.hikaye header{flex-direction:column;padding:10px 12px;gap:8px}.hikaye .logo img{width:96px}
+.butik section.oduller{padding:24px 8px}.oduller>div{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.oduller img,.oduller .bos{height:52px}.oduller figcaption b{font-size:15px;letter-spacing:0}.oduller figcaption span{display:none}
+}
+@media(min-width:701px){.kapak-alani{height:calc(100vh - 100px);min-height:440px}}
+@media(min-width:701px){a.tek{display:block;max-width:680px;margin-left:auto;margin-right:auto;text-align:center}a.tek img{width:100%}}

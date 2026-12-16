@@ -141,7 +141,7 @@ def home():
     kapak = f'<div class="kapak-alani">{kareler}<span class="noktalar"><button type="button" aria-label="1. görsel" class="acik"></button><button type="button" aria-label="2. görsel"></button></span></div>'
     biyo = f'<section class="orta biyo"><h2>{e(bio["baslik"])}</h2>{md(bio["metin"])}</section>'
     yazilar = f'<section><h2>ZEYTİNLİKTEN YAZILAR</h2><div class="simgeler">{icons}</div></section>'
-    y = ANA.get("yaglar") or {"gorsel": "/gorseller/09f9be59.webp", "dugme": "Tüm yağlarımız"}
+    y = ANA.get("yaglar") or {"gorsel": "/gorseller/e9e3a696.webp", "dugme": "Tüm yağlarımız"}
     yaglar = f'<section class="az"><h2>Yağlarımız</h2><a class="tek" href="{u("/zeytinyagi/")}">{img(y["gorsel"], "Yağlarımız")}<span class="btn">{e(y["dugme"])}</span></a></section>'
     od = ANA["oduller"]
     oduller = f'<section class="oduller"><h2>{e(od["baslik"])}</h2><div>' + "".join(

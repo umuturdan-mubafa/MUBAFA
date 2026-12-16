@@ -115,3 +115,6 @@ body:has(.kapak-alani) header.menu-acik{position:absolute;top:0;left:0;right:0;z
 .hikaye .simgeler img{width:100px;height:100px;max-width:100%;margin:-6px auto -10px}
 }
 @media(max-width:700px){.hikaye .galeri:has(img:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}}
+.butik main h1,.butik section.az h2{text-wrap:balance}
+@media(max-width:700px){.hikaye .logo img{width:80px}.hikaye header{padding:10px 18px}}
+.butik main section.az h2,.butik main section>h1:first-child{font-size:clamp(16px,5.2vw,30px);letter-spacing:.3px;white-space:nowrap;text-align:center}

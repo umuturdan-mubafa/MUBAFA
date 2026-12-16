@@ -150,7 +150,7 @@ def home():
     biyo = f'<section class="orta biyo"><h2>{e(bio["baslik"])}</h2>{md(bio["metin"])}</section>'
     yazilar = f'<section><h2>ZEYTİNLİKTEN YAZILAR</h2><div class="simgeler">{icons}</div></section>'
     y = ANA.get("yaglar") or {"gorsel": "/gorseller/e9e3a696.webp", "dugme": "Tüm yağlarımız"}
-    yaglar = f'<section class="az"><h2>Yağlarımız</h2><a class="tek" href="{u("/zeytinyagi/")}">{img(y["gorsel"], "Yağlarımız")}<span class="btn">{e(y["dugme"])}</span></a></section>'
+    yaglar = f'<section class="az"><h2>Erken Hasat Soğuk Sıkım Zeytinyağı</h2><a class="tek" href="{u("/zeytinyagi/")}">{img(y["gorsel"], "Yağlarımız")}<span class="btn">{e(y["dugme"])}</span></a></section>'
     od = ANA["oduller"]
     oduller = f'<section class="oduller"><h2>{e(od["baslik"])}</h2><div>' + "".join(
         f'<figure>{img(o.get("gorsel"), o["ulke"]) or "<span class=bos>★</span>"}<figcaption><b>{e(o["ulke"])}</b>' +
@@ -182,7 +182,7 @@ OUT.mkdir()
 copy_images()
 shutil.copytree(ROOT / "tema", OUT / "tema")
 home()
-page("/zeytinyagi", "Yağlarımız", f'<section><h1>Yağlarımız</h1>{cards()}</section>')
+page("/zeytinyagi", "Erken Hasat Soğuk Sıkım Zeytinyağı", f'<section><h1>Erken Hasat Soğuk Sıkım Zeytinyağı</h1>{cards()}</section>')
 for p in URUNLER:
     pics = p.get("gorseller") or []
     thumbs = "".join(f'<button type="button">{img(g, p["title"])}</button>' for g in pics)

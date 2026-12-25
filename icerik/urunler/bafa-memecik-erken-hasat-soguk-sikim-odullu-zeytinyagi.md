@@ -3,11 +3,9 @@ title: 2 Adet Memecik (400+) /2* 500 ml Ultra Yüksek Polifenollü Ödüllü Zey
 yayinda: true
 sira: 1
 gorseller:
-  - /gorseller/fd0d4536.webp
-  - /gorseller/688d5d94.webp
   - /gorseller/7544bc22.webp
   - /gorseller/423e7807.webp
-  - /gorseller/626f846a.webp
+  - /gorseller/IMG_3575.JPG
 tukendi: false
 trendyol: https://ty.gl/x1srx8dkrql4j
 fiyat: "950"

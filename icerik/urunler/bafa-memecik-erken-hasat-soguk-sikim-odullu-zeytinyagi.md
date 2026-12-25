@@ -1,20 +1,17 @@
 ---
-tukendi: true
 title: 2 Adet Memecik (400+) /2* 500 ml Ultra Yüksek Polifenollü Ödüllü Zeytinyağı
 yayinda: true
 sira: 10
-hasat_yili: ''
-trendyol: ''
-fiyat: ''
 gorseller:
-- /gorseller/fd0d4536.webp
-- /gorseller/688d5d94.webp
-- /gorseller/7544bc22.webp
-- /gorseller/6e3d3cb4.webp
-- /gorseller/423e7807.webp
-- /gorseller/626f846a.webp
+  - /gorseller/fd0d4536.webp
+  - /gorseller/688d5d94.webp
+  - /gorseller/7544bc22.webp
+  - /gorseller/423e7807.webp
+  - /gorseller/626f846a.webp
+tukendi: true
+trendyol: https://ty.gl/x1srx8dkrql4j
+fiyat: "950"
 ---
-
 ERKEN HASAT -SOĞUK SIKIM
 
 Kutu içeriği 2 Adet Memecik (400+) /2\* 500 ml Ultra Yüksek Polifenollü Ödüllü Zeytinyağı şeklindedir..

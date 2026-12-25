@@ -8,7 +8,7 @@ gorseller:
   - /gorseller/7544bc22.webp
   - /gorseller/423e7807.webp
   - /gorseller/626f846a.webp
-tukendi: true
+tukendi: false
 trendyol: https://ty.gl/x1srx8dkrql4j
 fiyat: "950"
 ---

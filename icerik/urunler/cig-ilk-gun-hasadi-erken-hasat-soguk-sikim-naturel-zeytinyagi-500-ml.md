@@ -1,7 +1,7 @@
 ---
 title: ÇİĞ İLK GÜN HASADI Erken Hasat Soğuk Sıkım Naturel Zeytinyağı 500 ML
 yayinda: true
-sira: 1
+sira: 2
 gorseller:
   - /gorseller/55371e4a.webp
   - /gorseller/88af9b65.webp

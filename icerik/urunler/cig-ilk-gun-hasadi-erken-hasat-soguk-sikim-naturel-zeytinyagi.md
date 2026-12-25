@@ -1,17 +1,15 @@
 ---
 title: ÇİĞ İLK GÜN HASADI Erken Hasat Soğuk Sıkım Naturel Zeytinyağı 1 Litre
 yayinda: true
-sira: 2
-hasat_yili: ''
-trendyol: ''
-fiyat: ''
+sira: 3
 gorseller:
-- /gorseller/5bebe2ec.webp
-- /gorseller/0d94f866.webp
-- /gorseller/148f96b4.webp
-- /gorseller/30b6a7b7.webp
+  - /gorseller/5bebe2ec.webp
+  - /gorseller/0d94f866.webp
+  - /gorseller/148f96b4.webp
+  - /gorseller/30b6a7b7.webp
+tukendi: true
+fiyat: "1300"
 ---
-
 **Mubafa "ÇİĞ" – İlk Gün Hasadı**
 
 Adını, hasat edildiği o ilk sabah dallarda asılı kalan kristal çiğ damlalarından aldı. Güneş zeytinliğimize dokunmadan hemen önce toplanan, sınırlı sayıdaki bu özel seri; doğanın en taze, en saf ve en canlı halini sunar. Şafak vaktinin serinliği, şimdi en yüksek polifenol değeriyle tabağınızda.
